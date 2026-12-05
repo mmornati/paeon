@@ -105,3 +105,7 @@ nav:
       - Configuration reference: configuration-reference.md
       - Command line, API and MCP: cli-and-api.md
       - Roadmap and limits: roadmap.md
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
